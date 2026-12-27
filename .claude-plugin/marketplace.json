@@ -1,0 +1,13 @@
+{
+  "name": "my-marketplace",
+  "owner": "94438181",
+  "description": "My AI skills and plugins",
+  "plugins": [
+    {
+      "name": "my-first-plugin",
+      "source": "./plugins/my-first-plugin",
+      "description": "My first AI plugin",
+      "version": "1.0.0"
+    }
+  ]
+}
